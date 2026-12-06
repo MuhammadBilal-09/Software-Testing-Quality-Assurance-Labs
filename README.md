@@ -1,0 +1,46 @@
+**Software Quality Engineering – Lab Repository**
+
+This repository contains lab exercises, practical implementations, and coursework completed as part of the **Software Testing & Quality Assurance** course. It serves as a collection of practical work demonstrating software testing and quality assurance concepts.
+
+Student Information
+
+| Field | Details |
+|---|---|
+| **Course Name** | Software Testing & Quality Assurance |
+| **Student Name** | Muhammad Bilal |
+| **Registration Number** | CSC-23F-043 |
+| **Semester** | 7th Semester |
+| **Section** | CS7A |
+| **Lab Instructor** | Hassan Raza |
+
+**Repository Overview**
+
+The purpose of this repository is to organize and maintain all laboratory tasks completed throughout the Software Testing & Quality Assurance course.
+
+Each lab is maintained in a separate directory to make the repository easy to navigate, understand, and update. The repository will be updated as additional laboratory exercises are completed.
+
+## Completed Labs
+
+| Lab No. | Directory | Description |
+|---|---|---|
+| Lab 07 | `Lab 07/` | Practical laboratory exercises and related implementation. |
+| Lab 08 | `Lab 08/` | Practical laboratory exercises and related implementation. |
+| Lab 09 | `Lab 09/` | Practical laboratory exercises and related implementation. |
+
+
+## Learning Objectives
+
+- Understand fundamental software quality engineering concepts.
+- Develop practical software testing skills.
+- Learn different software testing techniques and methodologies.
+- Identify, document, and analyze software defects.
+- Apply quality assurance principles to software applications.
+- Gain hands-on experience with software testing tools and techniques.
+
+## Repository Maintenance
+
+This repository is maintained throughout the semester. New laboratory exercises, implementations, and relevant documentation will be added as the course progresses.
+
+---
+
+*Developed and maintained by Muhammad Bilal.*
