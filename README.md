@@ -23,9 +23,12 @@ Each lab is maintained in a separate directory to make the repository easy to na
 
 | Lab No. | Directory | Description |
 |---|---|---|
-| Lab 07 | `Lab 07/` | Practical laboratory exercises and related implementation. |
-| Lab 08 | `Lab 08/` | Practical laboratory exercises and related implementation. |
-| Lab 09 | `Lab 09/` | Practical laboratory exercises and related implementation. |
+| Lab 01 | `Lab 01/` | Launch Browser & Navigate URLs |
+| Lab 02 | `Lab 02/` | Locating Web Elements |
+| Lab 03 | `Lab 03/` | Interacting with Form Elements |
+| Lab 04 | `Lab 04/` | Handling Alerts and Popups |
+| Lab 05 | `Lab 05/` | Waiting Mechanisms Basic |
+| Lab 06 | `Lab 06/` | Taking Screenshots |
 
 
 ## Learning Objectives
